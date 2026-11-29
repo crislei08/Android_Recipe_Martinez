@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="bg_cream">#FFF8F0</color>
+
+    <!-- Savory Colors -->
+    <color name="savory_green">#3E7C59</color>
+    <color name="savory_green_tint">#E3F1E8</color>
+
+    <!-- Sweet Colors -->
+    <color name="sweet_pink">#D6336C</color>
+    <color name="sweet_pink_tint">#FDE4EE</color>
+
+    <!-- Text Colors -->
+    <color name="text_charcoal">#2B2B2B</color>
+    <color name="text_secondary">#6B6B6B</color>
+
+    <!-- UI Elements -->
+    <color name="white">#FFFFFF</color>
+    <color name="swipe_delete_bg">#E53935</color>
+    <color name="card_stroke">#EAE3D9</color>
+</resources>
